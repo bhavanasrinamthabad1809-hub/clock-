@@ -39,7 +39,7 @@ arduino ide
 
 ## Bill of Materials
 
-| Component    | Quantity | Description         | Source                       | Price |
+| Component    | Quantity | Description         | Source                       | Price | 
 | ------------ | -------: | ------------------- | ---------------------------- | ----: |
 | ESP32-C3     |        1 | Microcontroller     | [link](https://robu.in/product/seeed-studio-xiao-esp32c3-tiny-mcu-board-with-wi-fi-and-ble-battery-charge-supported-power-efficiency-and-rich-interface/) | 749  |   $8.05 |
 | tft Display |        1 | Small display       | [link](https://robu.in/product/2-4-inch-spi-interface-240x320-touch-screen-tft-display-module/) |700 | $7.25 |
@@ -47,7 +47,7 @@ arduino ide
 | PCB          |        1 | Custom-designed PCB | [link](https://robu.in/)  | 1000 |   $10.75    |
 | buzzer | 1 | alarm sound | [Link](https://robu.in/product/1-month-warranty-1248/) | 151 |   $1.62  |
 | shipping | - |      -        |                          -                               | 200 |  $2.15 |
-| total charges | - |      -        |                          -                               | 3159 |  $33.97 |
+| total charges | - |      -        |                          -                               | 3159 ,$33.97 | 
 
 
 
