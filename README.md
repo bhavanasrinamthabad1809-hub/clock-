@@ -51,4 +51,4 @@ arduino ide
 
 
 
-this is updated bom . 
+this is updated bom . prices in inr and usd
